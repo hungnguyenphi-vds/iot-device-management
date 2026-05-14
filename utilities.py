@@ -1,6 +1,13 @@
 from datetime import datetime
 
 
+HANDSHAKE_PAYLOAD = {
+    "action": "handshake",
+    "clientId": "device-001",
+    "version": "1.0",
+    "token": "replace-me",
+}
+
 DEFAULT_COMMANDS = [
     {
         "name": "Ping",
@@ -44,6 +51,10 @@ DEFAULT_COMMANDS = [
             },
             "timeout": 10,
         },
+    },
+    {
+        "name": "Handshake",
+        "payload": HANDSHAKE_PAYLOAD,
     },
 ]
 
